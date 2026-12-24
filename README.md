@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/mechanism.gif" alt="Yash Saini — animated 3D mechanical gear assembly" width="100%">
+  <a href="https://yashsaini0756.github.io/"><img src="./assets/mechanism.gif" alt="Yash Saini — open the interactive portfolio" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://yashsaini0756.github.io/"><b>Portfolio</b></a> &nbsp; / &nbsp;
+  <a href="https://yashsaini0756.github.io/"><b>Launch interactive workspace ↗</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/yash-saini-360517437"><b>LinkedIn</b></a> &nbsp; / &nbsp;
   <a href="mailto:yashsaini0756@gmail.com"><b>Email</b></a>
 </p>
