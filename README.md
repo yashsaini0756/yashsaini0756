@@ -1,31 +1,44 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Yash Saini — Web, AI Agents and Android developer" width="100%">
+  <img src="./assets/mechanism.gif" alt="Yash Saini — animated 3D mechanical gear assembly" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://yashsaini0756.github.io/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/yash-saini-360517437">LinkedIn</a> ·
-  <a href="https://yashsaini0756.github.io/#contact">Contact</a>
+  <a href="https://yashsaini0756.github.io/"><b>Portfolio</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/yash-saini-360517437"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="mailto:yashsaini0756@gmail.com"><b>Email</b></a>
 </p>
 
-## About me
+## System overview
 
-I'm Yash Saini, a developer based in Jaipur, India. I build responsive websites, conversational AI agents and Android experiences. I'm currently a Web Developer / AI Agents Intern at hiimx.com.
+I'm **Yash Saini**, a developer in Jaipur, India. I build web interfaces, conversational AI agents and Android experiences. I'm currently a Web Developer / AI Agents Intern at hiimx.com.
 
-## What I build
-
-| Area | Tools and focus |
+| Module | Focus |
 | --- | --- |
-| Web | HTML, CSS, JavaScript, PHP, responsive UI |
-| AI agents | Gemini, conversational interfaces, voice, memory |
-| Android | Kotlin, Android SDK, notification listeners |
-| Design | UI/UX, branding, content design |
+| **01 · Web systems** | HTML, CSS, JavaScript, PHP, responsive interfaces |
+| **02 · AI agents** | Gemini, voice interfaces, conversational memory |
+| **03 · Android** | Kotlin, Android SDK, notification listeners |
+| **04 · Design** | UI/UX, branding, content design |
 
-## Featured work
+## Inside the agent loop
+
+<p align="center">
+  <img src="./assets/telemetry.gif" alt="Animated example of an agent loop and a simulated signal waveform" width="100%">
+</p>
+
+An illustrative code and signal simulation. Explore the [interactive code lab](https://yashsaini0756.github.io/#lab) for more examples.
+
+## Selected builds
 
 - **AI Personal Assistant** — Android voice assistant with Gemini, spoken replies and app controls.
 - **WhatsApp Reply Genius** — Notification-based reply suggestions in Hinglish.
-- **Dermasheen Salon agent** — Conversational assistant for a live business website.
+- **Dermasheen Salon agent** — Conversational assistant for a business website.
 - **PinkCityRetina** — Responsive website improvements across devices.
 
-Explore the [interactive portfolio](https://yashsaini0756.github.io/) for project details, experience and résumé.
+## Explore the work
+
+Visit the [portfolio](https://yashsaini0756.github.io/) for project details, work history and résumé.
+
+---
+
+*The mechanical render and signal animation are original looping graphics. Their source is in [tools](./tools/).*
+
